@@ -28,15 +28,6 @@ export const EnvelopeReveal: React.FC<EnvelopeRevealProps> = ({
           {data.bismillah}
         </p>
         <span className="eyebrow">{data.editionLabel}</span>
-        <p className="envelope-caption__names">
-          {hasPartnerOne ? (
-            <>
-              {data.partnerOne.firstName} <em>&amp;</em> {data.partnerTwo.firstName}
-            </>
-          ) : (
-            data.partnerTwo.firstName
-          )}
-        </p>
       </div>
 
       <div className="envelope-wrapper">
